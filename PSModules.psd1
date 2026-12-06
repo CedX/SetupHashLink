@@ -1,4 +1,4 @@
 @{
-	Pester = @{ repository = "PSGallery"; version = "[6.2.0,]" }
+	Pester = @{ repository = "PSGallery"; version = "[6.3.0,]" }
 	PSScriptAnalyzer = @{ repository = "PSGallery"; version = "[1.25.0,]" }
 }
