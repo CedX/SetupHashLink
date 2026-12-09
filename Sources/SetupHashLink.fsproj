@@ -23,7 +23,7 @@
 
 	<ItemGroup>
 		<InternalsVisibleTo Include="$(AssemblyName).Tests" />
-		<PackageReference Update="FSharp.Core" Version="11.0.101" />
+		<PackageReference Update="FSharp.Core" Version="11.0.102" />
 		<PackageReference Include="System.Management.Automation" Version="7.6.9" />
 	</ItemGroup>
 
