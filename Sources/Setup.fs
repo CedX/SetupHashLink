@@ -85,7 +85,7 @@ type Setup(release: Release) =
     for fileName, arguments in commands do
       use startedProcess = Process.Start(fileName, arguments)
       do! startedProcess.WaitForExitAsync() |> Async.Await
-      if startedProcess.ExitCode <> 0 then raise (ApplicationFailedException $"{fileName} {arguments}")
+      if startedProcess.ExitCode <> 0 then return raise (ApplicationFailedException $"{fileName} {arguments}")
 
     let ldLibraryPath = $"""{Environment.GetEnvironmentVariable "LD_LIBRARY_PATH"}{Path.PathSeparator}/usr/local/bin"""
     Environment.SetEnvironmentVariable("LD_LIBRARY_PATH", ldLibraryPath)
@@ -106,5 +106,5 @@ type Setup(release: Release) =
     for fileName, arguments in commands do
       use startedProcess = Process.Start(fileName, arguments)
       do! startedProcess.WaitForExitAsync() |> Async.Await
-      if startedProcess.ExitCode <> 0 then raise (ApplicationFailedException $"{fileName} {arguments}")
+      if startedProcess.ExitCode <> 0 then return raise (ApplicationFailedException $"{fileName} {arguments}")
   }
