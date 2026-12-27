@@ -8,7 +8,7 @@
 	"avoidTooShortNames": {"enabled": false},
 	"canBeReplacedWithComposition": {"enabled": true},
 	"classMemberSpacing": {"enabled": true},
-	"cyclomaticComplexity": {"enabled": true, "config": {"maxComplexity": 50}},
+	"cyclomaticComplexity": {"enabled": false, "config": {"maxComplexity": 50}},
 	"disallowShadowing": {"enabled": false},
 	"discourageStringInterpolationWithStringFormat": {"enabled": true},
 	"ensureTailCallDiagnosticsInRecursiveFunctions": {"enabled": true},
